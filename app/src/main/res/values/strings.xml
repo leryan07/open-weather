@@ -17,4 +17,5 @@
     <string name="retry_search">Retry Search</string>
     <string name="no_results">noResults</string>
     <string name="an_error_occurred_try_again">An error occurred, try again.</string>
+    <string name="location_tracker_error">Couldn\'t retrieve location. Make sure to grant permission and GPS is enabled.</string>
 </resources>
